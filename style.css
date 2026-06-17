@@ -1,0 +1,22 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 12px; /* Размер основного шрифта в <p></p>  */
+    background-color: #d0cdff; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */ 
+}
+h1 {
+    color: #00a800; /* Цвет заголовка */
+    font-size: 83px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+h2 {
+    color: #4b0323; /* Цвет заголовка */
+    font-size: 28px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+p {
+    color: #0c0c0c; /* Цвет текста */
+    font-size: 18px; /* Размер шрифта в пунктах */
+    font-family: Inter, sans-serif; /* Семейство шрифтов */
+    border: 2px solid #0a0000; /* Толщина и цвет рамки */
+}
